@@ -1,0 +1,57 @@
+.users-page {
+  padding: 16px;
+}
+
+.users-page__container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.users-page__title {
+  margin: 0 0 12px;
+  color: #222;
+}
+
+.users-page__layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 12px;
+}
+
+.users-page__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.users-page__search {
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.users-page__search:focus {
+  outline: none;
+  border-color: #888;
+}
+
+.users-page__state {
+  margin: 4px 0;
+  color: #444;
+}
+
+.users-page__state--error {
+  color: #cc3333;
+}
+
+.users-page__list {
+  display: grid;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .users-page__layout {
+    grid-template-columns: 1fr;
+  }
+}
